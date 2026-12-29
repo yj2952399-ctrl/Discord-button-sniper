@@ -1,0 +1,2 @@
+# Discord-button-sniper
+Auto
