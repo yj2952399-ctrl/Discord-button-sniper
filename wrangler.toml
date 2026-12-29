@@ -3,10 +3,6 @@ main = "src/index.ts"
 compatibility_date = "2025-06-01"
 workers_dev = true
 
-routes = [
-  { pattern = "cloud.m-ws.cc", custom_domain = true }
-]
-
 [[durable_objects.bindings]]
 name = "ENGINE"
 class_name = "Engine"
